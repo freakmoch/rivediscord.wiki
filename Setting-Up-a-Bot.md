@@ -17,7 +17,7 @@ I suck at explaining, but heres a rundown how to get this bot working. I am goin
 5.  Go to *line 24* and replace `yourrivefilehere.rive` with your actual rive file. Save the file
 6.  Open up your terminal in the `bot` folder. If you're using windows, cd to `%HOMEPATH%/Desktop/bot`
 7.  Install the discordie dependency by typing `npm install --save discordie`
-8.  Install the rivescript dependency by typing `npm install --save discordie`
+8.  Install the rivescript dependency by typing `npm install --save rivescript`
 
 ## 3. Add your bot to your server
 
